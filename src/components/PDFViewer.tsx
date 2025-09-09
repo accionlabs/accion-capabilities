@@ -9,7 +9,9 @@ import {
   MagnifyingGlassMinusIcon,
   ArrowDownTrayIcon,
   XMarkIcon,
-  DocumentIcon
+  DocumentIcon,
+  ArrowsPointingOutIcon,
+  ArrowsPointingInIcon
 } from '@heroicons/react/24/outline';
 import { getBasePath } from '../config/paths';
 
@@ -36,6 +38,10 @@ export const PDFViewer: React.FC<PDFViewerProps> = ({
   const [scale, setScale] = useState(1.0);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
+  const [isFullFrame, setIsFullFrame] = useState(false);
+  const [previousScale, setPreviousScale] = useState(1.0);
+  const [pageWidth, setPageWidth] = useState<number | null>(null);
+  const [pageHeight, setPageHeight] = useState<number | null>(null);
 
   useEffect(() => {
     setPageNumber(startPage);
@@ -45,6 +51,39 @@ export const PDFViewer: React.FC<PDFViewerProps> = ({
     setNumPages(numPages);
     setLoading(false);
     setError(null);
+  };
+
+  const onPageLoadSuccess = ({ width, height }: { width: number; height: number }) => {
+    setPageWidth(width);
+    setPageHeight(height);
+  };
+
+  const calculateFitScale = () => {
+    if (!pageWidth || !pageHeight) return 1.0;
+    
+    // Get viewport dimensions
+    const viewportWidth = window.innerWidth;
+    const viewportHeight = window.innerHeight - 200; // Account for headers and controls
+    
+    // Calculate scale to fit width and height
+    const scaleX = viewportWidth / pageWidth;
+    const scaleY = viewportHeight / pageHeight;
+    
+    // Use the smaller scale to ensure the entire page fits
+    return Math.min(scaleX, scaleY, 2.5) * 0.9; // 0.9 for some padding, max 2.5x
+  };
+
+  const toggleFullFrame = () => {
+    if (!isFullFrame) {
+      // Entering full frame - save current scale and set fit scale
+      setPreviousScale(scale);
+      const fitScale = calculateFitScale();
+      setScale(fitScale);
+    } else {
+      // Exiting full frame - restore previous scale
+      setScale(previousScale);
+    }
+    setIsFullFrame(!isFullFrame);
   };
 
   const onDocumentLoadError = (error: Error) => {
@@ -77,11 +116,15 @@ export const PDFViewer: React.FC<PDFViewerProps> = ({
   };
 
   const containerClass = isModal
-    ? "fixed inset-0 z-50 bg-black bg-opacity-50 flex items-center justify-center p-4"
+    ? isFullFrame
+      ? "fixed inset-0 z-50 bg-black bg-opacity-50 flex"
+      : "fixed inset-0 z-50 bg-black bg-opacity-50 flex items-center justify-center p-4"
     : "h-full flex flex-col bg-white";
 
   const contentClass = isModal
-    ? "bg-white rounded-lg shadow-xl max-w-6xl w-full max-h-[90vh] flex flex-col"
+    ? isFullFrame
+      ? "bg-white shadow-xl w-full h-full flex flex-col"
+      : "bg-white rounded-lg shadow-xl max-w-6xl w-full max-h-[90vh] flex flex-col"
     : "h-full flex flex-col";
 
   return (
@@ -96,6 +139,19 @@ export const PDFViewer: React.FC<PDFViewerProps> = ({
             </h3>
           </div>
           <div className="flex items-center space-x-2">
+            {isModal && (
+              <button
+                onClick={toggleFullFrame}
+                className="p-2 hover:bg-gray-100 rounded-lg transition-colors"
+                title={isFullFrame ? "Exit full frame" : "Enter full frame"}
+              >
+                {isFullFrame ? (
+                  <ArrowsPointingInIcon className="h-5 w-5 text-gray-600" />
+                ) : (
+                  <ArrowsPointingOutIcon className="h-5 w-5 text-gray-600" />
+                )}
+              </button>
+            )}
             <button
               onClick={downloadPDF}
               className="p-2 hover:bg-gray-100 rounded-lg transition-colors"
@@ -182,6 +238,7 @@ export const PDFViewer: React.FC<PDFViewerProps> = ({
                 className="shadow-lg"
                 renderTextLayer={true}
                 renderAnnotationLayer={true}
+                onLoadSuccess={onPageLoadSuccess}
               />
             </Document>
           </div>

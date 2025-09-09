@@ -23,6 +23,7 @@ export const DocumentCitations: React.FC<DocumentCitationsProps> = ({ entityId }
 
   useEffect(() => {
     const loadCitations = async () => {
+      setLoading(true);
       try {
         const response = await fetch(`${getBasePath()}/data/citations.json`);
         const data = await response.json();
@@ -32,9 +33,13 @@ export const DocumentCitations: React.FC<DocumentCitationsProps> = ({ entityId }
         
         if (data.citations && data.citations[entityId]) {
           setCitations(data.citations[entityId].sources || []);
+        } else {
+          // Clear citations if the entity doesn't have any
+          setCitations([]);
         }
       } catch (error) {
         console.error('Error loading citations:', error);
+        setCitations([]); // Clear citations on error as well
       } finally {
         setLoading(false);
       }

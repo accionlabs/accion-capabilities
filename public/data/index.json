@@ -218,6 +218,10 @@
       {
         "id": "platform_accion_connect",
         "name": "Accion Connect"
+      },
+      {
+        "id": "platform_ezedataops",
+        "name": "eZeDataOps - Accelerated Data Engineering Platform"
       }
     ],
     "accelerators": [
@@ -266,8 +270,8 @@
         "name": "Infoundry"
       },
       {
-        "id": "accelerator_legacy_migration",
-        "name": "Legacy Migration Accelerator"
+        "id": "accelerator_asimov_legacy_migration",
+        "name": "ASIMOV - App Modernization"
       },
       {
         "id": "accelerator_midas",

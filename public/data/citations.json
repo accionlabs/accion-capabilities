@@ -1344,6 +1344,62 @@
           "note": "Full platform documentation covering v1.0 and v2.0 with GenAI enhancements"
         }
       ]
+    },
+    "platform_ezedataops": {
+      "sources": [
+        {
+          "documentId": "doc_ezedataops_platform",
+          "title": "eZeDataOps Platform - Accelerated Data Engineering",
+          "path": "/pdfs/platforms/eZeDataOps Platform - Accelerated Data Engineering.pdf",
+          "pages": [1, 16],
+          "content": "Fully-configurable DataOps platform providing a smarter, faster and business-centric way of managing enterprise data. Features configuration-based ETL, distributed computing with Apache Spark, CDC, Data Lineage, Schema Drift handling, and both batch and streaming processing. Delivers 40-50% cost savings compared to traditional ETL tools.",
+          "confidence": "high",
+          "extractionDate": "2025-08-29",
+          "note": "Comprehensive platform documentation including architecture, use cases, and ROI metrics"
+        }
+      ]
+    },
+    "accelerator_midas": {
+      "sources": [
+        {
+          "documentId": "doc_midas_ml_platform",
+          "title": "MIDAS - ML Platform for Medical image Processing",
+          "path": "/pdfs/accelerators/MIDAS - ML Platform for Medical image Processing.pdf",
+          "pages": [1, 20],
+          "content": "Machine Learning-based platform for medical image processing and diagnosis detection. Provides a comprehensive three-stage pipeline for image enhancement, ROI extraction, and AI-powered classification to assist healthcare professionals in medical diagnostics.",
+          "confidence": "high",
+          "extractionDate": "2025-08-29",
+          "note": "Complete accelerator documentation covering three-stage processing pipeline, clinical applications, and deployment options"
+        }
+      ]
+    },
+    "accelerator_asimov_legacy_migration": {
+      "sources": [
+        {
+          "documentId": "doc_asimov_legacy_modernization",
+          "title": "ASIMOV-Legacy Modernization Solution Deck",
+          "path": "/pdfs/accelerators/ASIMOV-Legacy Modernization_Solution Deck.pdf",
+          "pages": [1, 25],
+          "content": "AI-powered agentic framework for end-to-end legacy system modernization and transformation. Features multi-agent system with specialized agents for analysis, transformation, and quality assurance. Delivers up to 70% reduction in migration time and 60% cost savings.",
+          "confidence": "high",
+          "extractionDate": "2025-08-29",
+          "note": "Comprehensive solution deck covering agentic architecture, migration capabilities, success stories, and implementation methodology"
+        }
+      ]
+    },
+    "accelerator_nexial": {
+      "sources": [
+        {
+          "documentId": "doc_nexial_automation_testing",
+          "title": "Nexial Automation Testing",
+          "path": "/pdfs/accelerators/Nexial Automation Testing.pdf",
+          "pages": [1, 20],
+          "content": "Open-source, low-code test automation framework providing keyword-driven, hybrid approach with spreadsheet interface. Supports web, API, database testing with CI/CD integration. Reduces testing effort by 60-70%.",
+          "confidence": "high",
+          "extractionDate": "2025-08-29",
+          "note": "Complete documentation covering framework capabilities, implementation approach, client references, and competitive advantages"
+        }
+      ]
     }
   }
 }

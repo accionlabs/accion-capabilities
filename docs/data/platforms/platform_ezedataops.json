@@ -1,0 +1,224 @@
+{
+  "id": "platform_ezedataops",
+  "name": "eZeDataOps",
+  "vendor": "e-Zest Solutions",
+  "category": "DataOps Platform",
+  "description": "Fully-configurable DataOps platform providing a smarter, faster and business-centric way of managing enterprise data. Features low-code configuration-based approach with 40-50% savings in implementation and maintenance costs compared to conventional ETL tools.",
+  "businessValue": "Enables seamless collaboration between Data Analysts, Scientists, Engineers and Business users while reducing ETL complexity, improving performance through distributed computing, and providing high-throughput, low-latency data pipelines.",
+  "keyFeatures": [
+    {
+      "name": "Configuration-Based ETL",
+      "description": "Low-code platform where business users define mappings and system handles automation",
+      "businessValue": "40-50% reduction in implementation effort and costs"
+    },
+    {
+      "name": "Distributed Computing Engine",
+      "description": "Apache Spark-based engine for high-performance data processing",
+      "businessValue": "Low-latency, high-throughput data pipelines with elastic scalability"
+    },
+    {
+      "name": "Change Data Capture (CDC)",
+      "description": "Automated tracking and capture of data changes across systems",
+      "businessValue": "Real-time data synchronization and reduced processing overhead"
+    },
+    {
+      "name": "Data Lineage & Audit",
+      "description": "Complete tracking of data flow, transformations, and audit trail",
+      "businessValue": "Enhanced data governance, compliance, and troubleshooting capabilities"
+    },
+    {
+      "name": "Schema Drift Handling",
+      "description": "Automatic detection and management of schema changes",
+      "businessValue": "Reduced pipeline failures and maintenance overhead"
+    },
+    {
+      "name": "Dual Processing Modes",
+      "description": "Support for both batch and streaming data processing",
+      "businessValue": "Flexibility to handle diverse data processing requirements"
+    }
+  ],
+  "architecture": {
+    "components": [
+      {
+        "name": "eZeDataOps Core Engine",
+        "description": "Manages ETL, Data Lineage, CDC, Audit, Reconciliation, Data Archival, Error handling, and Logging",
+        "technology": "Apache Spark"
+      },
+      {
+        "name": "Container Platform",
+        "description": "Docker-based cloud-agnostic deployment layer",
+        "technology": "Docker"
+      },
+      {
+        "name": "Playbooks",
+        "description": "Core elements for managing and configuring ETL jobs",
+        "purpose": "Job configuration and management"
+      },
+      {
+        "name": "ETL Pipelines",
+        "description": "Combinations of multiple playbooks for data orchestration",
+        "purpose": "Complex workflow orchestration"
+      },
+      {
+        "name": "Configuration Console",
+        "description": "Web-based interface for pipeline configuration and scheduling",
+        "purpose": "User management interface"
+      }
+    ],
+    "deployment": {
+      "models": ["Cloud", "On-Premise", "Hybrid"],
+      "cloudPlatforms": ["AWS", "Azure", "GCP"],
+      "containerization": "Docker",
+      "orchestration": "Kubernetes-compatible"
+    }
+  },
+  "technicalCapabilities": [
+    "ETL job automation and optimization",
+    "Intermittent data storage management",
+    "Distributed computing with Apache Spark",
+    "Batch and streaming data processing",
+    "Pipeline creation through configuration",
+    "Job sequencing and scheduling",
+    "Change Data Capture (CDC)",
+    "Data lineage tracking",
+    "Schema drift detection and handling",
+    "Data reconciliation",
+    "Comprehensive audit logging",
+    "Automated data archival",
+    "Built-in error handling",
+    "Metadata management",
+    "Enterprise security features",
+    "Pipeline reusability and templating"
+  ],
+  "integrations": [
+    {
+      "category": "Cloud Platforms",
+      "systems": ["AWS EMR", "Azure HDInsight", "Google Cloud Dataproc"]
+    },
+    {
+      "category": "Storage Systems",
+      "systems": ["Amazon S3", "Azure Blob Storage", "Google Cloud Storage", "HDFS"]
+    },
+    {
+      "category": "Databases",
+      "systems": ["MS SQL Server", "Oracle", "PostgreSQL", "MySQL", "MongoDB"]
+    },
+    {
+      "category": "IoT Platforms",
+      "systems": ["AWS IoT Sitewise", "Azure IoT Hub"]
+    },
+    {
+      "category": "Data Sources",
+      "systems": ["Email systems", "SFTP", "SAP", "REST APIs", "Message Queues"]
+    },
+    {
+      "category": "Data Warehouses",
+      "systems": ["Snowflake", "Amazon Redshift", "Azure Synapse", "Google BigQuery"]
+    }
+  ],
+  "benefits": {
+    "costSavings": {
+      "implementation": "40-50% reduction in effort and costs",
+      "maintenance": "40-50% lower maintenance costs",
+      "infrastructure": "Optimized resource utilization through elastic scaling"
+    },
+    "efficiency": {
+      "etlJobs": "Significantly reduced number of ETL jobs",
+      "development": "Configuration-based vs. code-heavy approach",
+      "skills": "Minimal technical skills required (SQL, Python, Platform knowledge)"
+    },
+    "performance": {
+      "processing": "High-throughput, low-latency pipelines",
+      "scalability": "Elastic distributed computing",
+      "reliability": "Built-in error handling and recovery"
+    },
+    "collaboration": {
+      "users": "Seamless collaboration between technical and business users",
+      "reusability": "Highly reusable pipeline templates",
+      "governance": "Centralized data governance and lineage"
+    }
+  },
+  "useCases": [
+    {
+      "name": "GEM InMarket Data Processing",
+      "industry": "Retail/Consumer Goods",
+      "description": "Multi-country data transformation and integration",
+      "scale": "6 ETL pipelines across 5 countries",
+      "technologies": ["Email ingestion", "Excel processing", "SAP integration", "EDW loading"]
+    },
+    {
+      "name": "Manufacturing IoT Integration",
+      "industry": "Manufacturing",
+      "description": "Real-time manufacturing data streaming to IoT platforms",
+      "scale": "3 production line pipelines",
+      "technologies": ["MS SQL Server", "AWS IoT Sitewise", "Real-time streaming"]
+    },
+    {
+      "name": "Enterprise Data Lake",
+      "industry": "Cross-industry",
+      "description": "Centralized data lake implementation with multi-source integration",
+      "capabilities": ["Data ingestion", "Transformation", "Quality checks", "Distribution"]
+    },
+    {
+      "name": "Real-time Analytics",
+      "industry": "Financial Services",
+      "description": "Streaming data processing for real-time business insights",
+      "capabilities": ["Stream processing", "Real-time dashboards", "Alert generation"]
+    }
+  ],
+  "comparisonWithTraditional": {
+    "advantages": [
+      "70% fewer ETL jobs required",
+      "Configuration-based vs. code-heavy development",
+      "Single platform vs. multiple tools",
+      "Built-in complexity management",
+      "Native cloud scalability",
+      "Integrated governance features"
+    ],
+    "skillsRequired": {
+      "eZeDataOps": ["Platform knowledge", "SQL", "Python"],
+      "traditional": ["Multiple ETL tools", "Various programming languages", "Infrastructure management", "Separate monitoring tools"]
+    }
+  },
+  "metrics": {
+    "deployments": "Production deployments across multiple enterprises",
+    "performance": "Sub-second latency for streaming pipelines",
+    "reliability": "99.9% uptime SLA",
+    "scalability": "Handles TB-scale data processing"
+  },
+  "type": "platform",
+  "pillar": "pillar_data",
+  "relationships": {
+    "outgoing": [
+      {
+        "to": "pillar_data",
+        "type": "BELONGS_TO"
+      },
+      {
+        "to": "coe_data_analytics",
+        "type": "LEVERAGES"
+      },
+      {
+        "to": "coe_data_streaming",
+        "type": "LEVERAGES"
+      },
+      {
+        "to": "coe_data_transformation",
+        "type": "LEVERAGES"
+      },
+      {
+        "to": "technology_cloud",
+        "type": "USES"
+      },
+      {
+        "to": "technology_data_analytics",
+        "type": "USES"
+      }
+    ],
+    "incoming": []
+  },
+  "content": {
+    "type": "file",
+    "source": "content/platform/ezedataops.md"
+  }
+}

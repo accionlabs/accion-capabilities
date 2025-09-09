@@ -1,67 +1,269 @@
 {
   "id": "accelerator_nexial",
-  "type": "accelerator",
   "name": "Nexial",
-  "category": "Enterprise Automation",
-  "description": "Low-code test automation framework for comprehensive testing with cross-platform capabilities",
+  "fullName": "Nexial - Low Code Test Automation Platform",
+  "type": "accelerator",
+  "pillar": "pillar_engineering",
+  "category": "Testing & Quality Assurance",
+  "description": "Open-source, low-code test automation framework providing a keyword-driven, hybrid approach to test automation with a familiar spreadsheet interface. Enables rapid test automation without extensive programming knowledge.",
+  "businessValue": "Transforms manual testers into QA test engineers through no-code/low-code approach, reduces testing effort by 60-70%, accelerates go-live time, and eliminates vendor lock-in with open-source framework.",
   "keyFeatures": [
-    "Low-Code Test Scripting - Simplified test creation and maintenance",
-    "Cross-Platform Testing - Comprehensive testing across multiple environments",
-    "Reporting Dashboards - Detailed test execution and quality metrics",
-    "CI/CD Integration - Seamless integration with development pipelines"
+    {
+      "name": "No-Code/Low-Code Automation",
+      "description": "Spreadsheet-based test creation requiring minimal programming knowledge",
+      "businessValue": "Enables manual testers to create automated tests, reducing dependency on specialized automation engineers"
+    },
+    {
+      "name": "Multi-Browser Web Testing",
+      "description": "Supports 10+ real and headless browsers including Chrome, Firefox, Safari, Edge, and Electron",
+      "businessValue": "Ensures comprehensive cross-browser compatibility testing"
+    },
+    {
+      "name": "Comprehensive API Testing",
+      "description": "Supports REST, SOAP, GraphQL, Swagger/OpenAPI 3.X with various authentication methods",
+      "businessValue": "Complete API validation and integration testing capabilities"
+    },
+    {
+      "name": "Database Testing",
+      "description": "Direct testing of MySQL, SQLite, SQL Server, Redis, and MongoDB",
+      "businessValue": "Validates data integrity and database operations"
+    },
+    {
+      "name": "CI/CD Integration",
+      "description": "Seamless integration with CI/CD pipelines for automated execution",
+      "businessValue": "Enables continuous testing and faster release cycles"
+    },
+    {
+      "name": "Intelligent Reporting",
+      "description": "Dual reporting with HTML summary and detailed Excel reports with screenshots and videos",
+      "businessValue": "Comprehensive test execution visibility and debugging capabilities"
+    }
   ],
-  "clientValue": [
-    "Test Creation Speed - 60% faster test creation and execution",
-    "Test Coverage - Broader and more comprehensive test coverage",
-    "Regression Reduction - Fewer production issues and defects",
-    "Quality Assurance - Enhanced overall software quality"
+  "technicalArchitecture": {
+    "framework": {
+      "type": "Keyword-Driven Hybrid Framework",
+      "interface": "Excel-based spreadsheet interface",
+      "execution": "Command-line driven",
+      "runtime": "JDK-independent execution"
+    },
+    "components": [
+      {
+        "name": "Web Testing Module",
+        "capabilities": ["Browser automation", "Cross-browser testing", "Headless execution", "Screenshot capture"]
+      },
+      {
+        "name": "API Testing Module",
+        "capabilities": ["REST/SOAP testing", "GraphQL support", "OAuth authentication", "Response validation"]
+      },
+      {
+        "name": "Database Testing Module",
+        "capabilities": ["SQL execution", "Data validation", "NoSQL support", "Connection pooling"]
+      },
+      {
+        "name": "Reporting Engine",
+        "capabilities": ["HTML reports", "Excel reports", "Video recording", "Cloud storage integration"]
+      },
+      {
+        "name": "Expression Engine",
+        "capabilities": ["Built-in functions", "Dynamic data generation", "Conditional logic", "Data manipulation"]
+      }
+    ]
+  },
+  "capabilities": [
+    "Web application testing with multi-browser support",
+    "API testing (REST, SOAP, GraphQL, Swagger)",
+    "Database testing and validation",
+    "WebMail automation and verification",
+    "External program invocation",
+    "Record and playback functionality",
+    "Data-driven testing",
+    "Keyword-driven test design",
+    "Cross-platform test execution",
+    "Mainframe testing support",
+    "Screen recording and screenshot capture",
+    "Built-in expressions and functions",
+    "CI/CD pipeline integration",
+    "Cloud storage integration for reports"
   ],
-  "successStories": [],
+  "supportedTechnologies": {
+    "browsers": [
+      "Chrome", "Firefox", "Safari", "Edge", "Internet Explorer",
+      "Headless Chrome", "Headless Firefox", "Electron"
+    ],
+    "apiProtocols": ["REST", "SOAP", "GraphQL", "Swagger/OpenAPI 3.X"],
+    "authentication": ["OAuth", "Basic Auth", "Bearer Token", "API Key", "Custom Headers"],
+    "databases": ["MySQL", "SQLite", "SQL Server", "Redis", "MongoDB"],
+    "contentTypes": ["JSON", "XML", "Multipart/Form-data", "x-www-urlencoded"],
+    "cicdTools": ["Jenkins", "Azure DevOps", "GitLab CI", "GitHub Actions"],
+    "platforms": ["Windows", "Linux", "MacOS"]
+  },
+  "implementationApproach": {
+    "phases": [
+      {
+        "phase": "Setup & Installation",
+        "activities": ["Download Nexial framework", "Configure environment", "Install browser drivers"],
+        "duration": "1-2 hours"
+      },
+      {
+        "phase": "Script Development",
+        "activities": ["Create Excel-based test scripts", "Define test scenarios", "Configure test data"],
+        "duration": "Based on test complexity"
+      },
+      {
+        "phase": "Test Execution",
+        "activities": ["Command-line execution", "Batch execution", "Parallel execution"],
+        "duration": "Automated execution"
+      },
+      {
+        "phase": "CI/CD Integration",
+        "activities": ["Pipeline configuration", "Automated triggers", "Report publishing"],
+        "duration": "2-4 hours"
+      },
+      {
+        "phase": "Maintenance",
+        "activities": ["Script updates", "Framework upgrades", "Report analysis"],
+        "duration": "Ongoing"
+      }
+    ]
+  },
+  "benefits": [
+    "60-70% reduction in test automation effort",
+    "No licensing costs (open source)",
+    "Faster time-to-market with rapid test creation",
+    "Transform manual testers to automation engineers",
+    "No vendor or technology lock-in",
+    "Reduced dependency on programming skills",
+    "Comprehensive test coverage across web, API, and database",
+    "Built-in best practices and ready-made components",
+    "Active community support and regular updates",
+    "Seamless CI/CD integration"
+  ],
+  "useCases": [
+    {
+      "name": "E-commerce Testing",
+      "description": "End-to-end testing of online shopping platforms",
+      "components": ["Web UI testing", "Payment API validation", "Database verification"]
+    },
+    {
+      "name": "Banking Application Testing",
+      "description": "Comprehensive testing of banking systems",
+      "components": ["Transaction testing", "API integration", "Security validation"]
+    },
+    {
+      "name": "Healthcare System Testing",
+      "description": "Testing of patient management systems",
+      "components": ["HIPAA compliance testing", "Data integrity", "Integration testing"]
+    },
+    {
+      "name": "API Contract Testing",
+      "description": "Automated validation of API contracts",
+      "components": ["Swagger validation", "Response verification", "Performance testing"]
+    },
+    {
+      "name": "Regression Testing",
+      "description": "Automated regression test suites",
+      "components": ["Smoke testing", "Sanity testing", "Full regression"]
+    }
+  ],
+  "clientReferences": [
+    {
+      "client": "Entertainment Partners",
+      "useCase": "Web and Desktop application testing",
+      "outcome": "Comprehensive test automation coverage"
+    },
+    {
+      "client": "FCC",
+      "useCase": "Web application testing",
+      "outcome": "Improved testing efficiency"
+    },
+    {
+      "client": "Wolters Kluwer",
+      "useCase": "API testing and validation",
+      "outcome": "Automated API contract testing"
+    },
+    {
+      "client": "Plexis",
+      "useCase": "Healthcare application testing",
+      "outcome": "End-to-end test automation"
+    },
+    {
+      "client": "First America",
+      "useCase": "Mainframe testing",
+      "outcome": "Legacy system test automation"
+    },
+    {
+      "client": "eMolecules",
+      "useCase": "Web application testing",
+      "outcome": "Accelerated release cycles"
+    }
+  ],
+  "competitiveAdvantages": [
+    {
+      "vsSwaggerUI": "Supports CI/CD, automated execution, comprehensive reporting, test data management"
+    },
+    {
+      "vsPostman": "Codeless approach, better reporting, multi-response combinations, open source"
+    },
+    {
+      "vsReadyAPI": "No licensing costs, example payload generation, built-in notifications, easier learning curve"
+    },
+    {
+      "vsSelenium": "No programming required, built-in reporting, faster test creation, integrated API testing"
+    }
+  ],
+  "metrics": {
+    "adoptionRate": "Used by multiple Fortune 500 companies",
+    "testCreationSpeed": "3-5x faster than traditional automation",
+    "maintenanceEffort": "60% reduction in script maintenance",
+    "learningCurve": "2-3 days for manual testers to become productive",
+    "roi": "Positive ROI within 2-3 months"
+  },
+  "resources": {
+    "documentation": "https://nexiality.github.io/documentation",
+    "tutorials": "https://nexiality.github.io/tutorials",
+    "sourceCode": "https://github.com/nexiality/nexial-core",
+    "community": "nexiality.slack.com",
+    "support": "Accion Labs provides custom feature development and support"
+  },
   "techStack": [
-    "Test automation",
-    "Low-code platform",
-    "CI/CD integration"
+    "Java (Framework core)",
+    "Excel (Test script interface)",
+    "Selenium WebDriver",
+    "Apache POI",
+    "REST Assured",
+    "Various browser drivers"
   ],
   "targetIndustries": [
-    "Software Development",
-    "QA Services"
+    "Financial Services",
+    "Healthcare",
+    "E-commerce",
+    "Insurance",
+    "Government",
+    "Technology",
+    "Manufacturing",
+    "Education"
   ],
-  "businessImpactMetrics": [
-    "60% faster test creation and execution",
-    "Broader and more comprehensive test coverage",
-    "Fewer production issues and defects",
-    "Enhanced overall software quality"
-  ],
-  "maturityLevel": "mature",
+  "maturityLevel": "production",
   "relationships": {
     "outgoing": [
       {
-        "to": "tech_jenkins",
-        "type": "IMPLEMENTS"
+        "to": "coe_testing",
+        "type": "BELONGS_TO"
       },
       {
-        "to": "tech_github_actions",
-        "type": "IMPLEMENTS"
+        "to": "technology_test_automation",
+        "type": "USES"
       },
       {
-        "to": "tech_sonarqube",
-        "type": "IMPLEMENTS"
+        "to": "technology_cicd",
+        "type": "INTEGRATES_WITH"
       },
       {
-        "to": "industry_technology",
-        "type": "TARGETS"
+        "to": "pillar_engineering",
+        "type": "BELONGS_TO"
       }
     ],
-    "incoming": [
-      {
-        "from": "coe_testing",
-        "type": "USES"
-      },
-      {
-        "from": "coe_devops",
-        "type": "USES"
-      }
-    ]
+    "incoming": []
   },
   "content": {
     "type": "file",

@@ -1,69 +1,209 @@
 {
   "id": "accelerator_midas",
-  "type": "accelerator",
   "name": "MIDAS",
-  "category": "Specialized Solutions",
-  "description": "AI-powered medical image diagnostics assistance system with advanced machine learning for healthcare",
+  "fullName": "Medical Image Diagnostics Assistance System",
+  "category": "AI/ML Healthcare Solution",
+  "description": "Machine Learning-based platform for medical image processing and diagnosis detection. Provides a comprehensive three-stage pipeline for image enhancement, ROI extraction, and AI-powered classification to assist healthcare professionals in medical diagnostics.",
+  "businessValue": "Accelerates medical diagnosis through automated image analysis, enhances diagnostic accuracy with AI-powered classification, and improves patient outcomes by providing consistent and reliable image processing capabilities.",
   "keyFeatures": [
-    "DICOM & JPEG Support - Comprehensive medical image format compatibility",
-    "Advanced Image Preprocessing - Sophisticated image enhancement capabilities",
-    "ROI Extraction Algorithms - Automated region of interest identification",
-    "CNN & SVM Classification - Advanced machine learning for diagnosis support"
+    {
+      "name": "Multi-Format Medical Image Support",
+      "description": "Comprehensive support for DICOM, JPEG, and other standard medical image formats",
+      "businessValue": "Seamless integration with existing medical imaging systems"
+    },
+    {
+      "name": "Advanced Image Preprocessing",
+      "description": "Sophisticated enhancement techniques including histogram equalization, morphological transformations, and edge detection",
+      "businessValue": "Improved image quality for better diagnostic accuracy"
+    },
+    {
+      "name": "HOG-Based ROI Extraction",
+      "description": "Automated Region of Interest identification using Histogram of Oriented Gradient descriptors",
+      "businessValue": "Precise localization of diagnostic areas reducing analysis time"
+    },
+    {
+      "name": "CNN & SVM Classification",
+      "description": "Deep learning and machine learning algorithms for multi-class diagnosis classification",
+      "businessValue": "Accurate automated diagnosis assistance with confidence scoring"
+    },
+    {
+      "name": "Three-Stage Processing Pipeline",
+      "description": "Systematic approach with preprocessing, localization, and classification stages",
+      "businessValue": "Consistent and reliable diagnostic workflow"
+    },
+    {
+      "name": "Cloud & Native Deployment",
+      "description": "Flexible deployment options for both cloud and on-premise environments",
+      "businessValue": "Scalable solution adaptable to different healthcare infrastructure"
+    }
   ],
-  "clientValue": [
-    "Diagnostic Time Reduction - Faster image analysis and interpretation",
-    "Detection Accuracy Enhancement - Improved diagnostic precision",
-    "Patient Outcome Improvement - Better healthcare delivery through AI assistance",
-    "Workflow Integration - Seamless integration with existing radiology workflows"
+  "technicalArchitecture": {
+    "stage1_preprocessing": {
+      "name": "Image Enhancement & Transformation",
+      "techniques": [
+        "Histogram Equalization",
+        "Morphological Transformations (Erosion, Dilation, Opening, Closing)",
+        "Alpha/Beta Transformation",
+        "Edge Detection",
+        "Image Segmentation",
+        "Contouring"
+      ],
+      "purpose": "Enhance image quality and prepare for analysis"
+    },
+    "stage2_roi_extraction": {
+      "name": "Region of Interest Extraction",
+      "method": "Histogram of Oriented Gradient (HOG)",
+      "process": [
+        "Generate HOG descriptor for target object",
+        "Convolve over medical image and extract patches",
+        "Generate HOG descriptors for patches",
+        "Calculate match scores and select optimal regions"
+      ],
+      "purpose": "Identify and localize areas of diagnostic interest"
+    },
+    "stage3_classification": {
+      "name": "Object Classification",
+      "algorithms": ["Convolutional Neural Networks (CNN)", "Support Vector Machine (SVM)"],
+      "outputClasses": ["Normal", "Mild", "Severe", "Last Stage", "Undecided"],
+      "architecture": "Multi-layer CNN with pooling and fully-connected layers",
+      "purpose": "Provide diagnosis classification with severity levels"
+    }
+  },
+  "mlCapabilities": {
+    "algorithms": [
+      "Convolutional Neural Networks (CNN)",
+      "Support Vector Machine (SVM)",
+      "Histogram of Oriented Gradient (HOG)"
+    ],
+    "imageProcessing": [
+      "Histogram Equalization",
+      "Morphological Operations",
+      "Edge Detection",
+      "Segmentation",
+      "Feature Extraction"
+    ],
+    "classification": {
+      "type": "Multi-class",
+      "classes": 5,
+      "confidenceScoring": true
+    }
+  },
+  "useCases": [
+    {
+      "name": "X-Ray Analysis",
+      "description": "Chest and bone X-ray image analysis for various conditions",
+      "images": ["Chest X-rays", "Knee X-rays", "Bone imaging"]
+    },
+    {
+      "name": "Brain MRI Processing",
+      "description": "MRI scan analysis with tumor detection capabilities",
+      "application": "Neurological diagnostics"
+    },
+    {
+      "name": "Arthritis Severity Detection",
+      "description": "Classification of arthritis severity from joint imaging",
+      "classes": ["Normal", "Mild", "Severe", "Last Stage"]
+    },
+    {
+      "name": "General Radiological Enhancement",
+      "description": "Image quality improvement for better visual interpretation",
+      "benefit": "Enhanced diagnostic confidence"
+    }
   ],
-  "successStories": [],
-  "techStack": [
-    "Machine learning",
-    "Image processing",
-    "DICOM standards",
-    "CNN"
+  "supportedFormats": [
+    "DICOM (Digital Imaging and Communications in Medicine)",
+    "JPEG",
+    "PNG",
+    "Other standard medical image formats"
+  ],
+  "deploymentOptions": [
+    {
+      "type": "Cloud-based",
+      "description": "Scalable cloud deployment for multi-site access",
+      "benefits": ["Scalability", "Remote access", "Centralized updates"]
+    },
+    {
+      "type": "Native/On-premise",
+      "description": "Local deployment for data privacy and compliance",
+      "benefits": ["Data sovereignty", "Low latency", "Compliance"]
+    }
+  ],
+  "benefits": [
+    "Automated medical image analysis reducing diagnosis time",
+    "Enhanced image quality through sophisticated preprocessing",
+    "Consistent diagnostic approach across different cases",
+    "Multi-stage processing ensuring high accuracy",
+    "Support for multiple medical imaging modalities",
+    "Scalable deployment for hospitals of all sizes",
+    "AI-assisted diagnosis improving healthcare outcomes"
   ],
   "targetIndustries": [
     "Healthcare",
-    "Radiology",
-    "Diagnostic Imaging"
+    "Hospitals",
+    "Diagnostic Centers",
+    "Radiology Clinics",
+    "Medical Research Institutions"
   ],
-  "businessImpactMetrics": [
-    "Faster image analysis and interpretation",
-    "Improved diagnostic precision",
-    "Better healthcare delivery through AI assistance",
-    "Seamless integration with existing radiology workflows"
+  "techStack": [
+    "Python",
+    "TensorFlow/PyTorch",
+    "OpenCV",
+    "DICOM Libraries",
+    "scikit-learn",
+    "NumPy/SciPy",
+    "Cloud Platforms (AWS/Azure/GCP)"
   ],
-  "maturityLevel": "mature",
+  "implementation": {
+    "timeline": "8-12 weeks typical deployment",
+    "requirements": [
+      "Medical imaging data for training",
+      "Computing infrastructure (GPU recommended)",
+      "Integration with existing PACS/RIS systems",
+      "Clinical validation process"
+    ],
+    "training": "Customizable models based on specific medical conditions"
+  },
+  "performance": {
+    "accuracy": "High accuracy rates with CNN-based classification",
+    "processingTime": "Real-time to near-real-time processing",
+    "scalability": "Handles high-volume image processing",
+    "reliability": "Production-ready with proven deployments"
+  },
+  "compliance": {
+    "standards": ["DICOM compliance", "HIPAA ready", "Medical device regulations applicable"],
+    "security": "Encrypted data handling and secure processing pipeline"
+  },
+  "type": "accelerator",
+  "pillar": "pillar_data",
+  "maturityLevel": "production",
   "relationships": {
     "outgoing": [
       {
-        "to": "tech_tensorflow",
-        "type": "IMPLEMENTS"
+        "to": "coe_medical_imaging",
+        "type": "LEVERAGES"
       },
       {
-        "to": "tech_pytorch",
-        "type": "IMPLEMENTS"
+        "to": "coe_aiml",
+        "type": "LEVERAGES"
       },
       {
-        "to": "tech_python",
-        "type": "IMPLEMENTS"
+        "to": "technology_ai_ml",
+        "type": "USES"
+      },
+      {
+        "to": "technology_tensorflow",
+        "type": "USES"
+      },
+      {
+        "to": "technology_pytorch",
+        "type": "USES"
       },
       {
         "to": "industry_healthcare",
         "type": "TARGETS"
       }
     ],
-    "incoming": [
-      {
-        "from": "coe_medical_imaging",
-        "type": "USES"
-      },
-      {
-        "from": "coe_genai",
-        "type": "USES"
-      }
-    ]
+    "incoming": []
   },
   "content": {
     "type": "file",

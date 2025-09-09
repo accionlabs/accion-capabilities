@@ -446,15 +446,15 @@
       "folder": "accelerators",
       "file": "accelerator_infoundry.json"
     },
-    "accelerator_legacy_migration": {
-      "id": "accelerator_legacy_migration",
+    "accelerator_asimov_legacy_migration": {
+      "id": "accelerator_asimov_legacy_migration",
       "type": "accelerator",
       "name": "Legacy Migration Accelerator",
       "description": "AI-powered legacy system modernization and transformation with comprehensive testing framework",
       "category": "Legacy Modernization",
       "tags": [],
       "folder": "accelerators",
-      "file": "accelerator_legacy_migration.json"
+      "file": "accelerator_asimov_legacy_migration.json"
     },
     "accelerator_midas": {
       "id": "accelerator_midas",
@@ -1622,7 +1622,7 @@
       "accelerator_gen_ai_in_a_box",
       "accelerator_genai_studio",
       "accelerator_infoundry",
-      "accelerator_legacy_migration",
+      "accelerator_asimov_legacy_migration",
       "accelerator_midas",
       "accelerator_nexial",
       "accelerator_support_bots"
@@ -4028,27 +4028,27 @@
       "type": "TARGETS"
     },
     {
-      "from": "accelerator_legacy_migration",
+      "from": "accelerator_asimov_legacy_migration",
       "to": "tech_python",
       "type": "IMPLEMENTS"
     },
     {
-      "from": "accelerator_legacy_migration",
+      "from": "accelerator_asimov_legacy_migration",
       "to": "tech_nodejs",
       "type": "IMPLEMENTS"
     },
     {
-      "from": "accelerator_legacy_migration",
+      "from": "accelerator_asimov_legacy_migration",
       "to": "tech_react",
       "type": "IMPLEMENTS"
     },
     {
-      "from": "accelerator_legacy_migration",
+      "from": "accelerator_asimov_legacy_migration",
       "to": "industry_financial_services",
       "type": "TARGETS"
     },
     {
-      "from": "accelerator_legacy_migration",
+      "from": "accelerator_asimov_legacy_migration",
       "to": "industry_manufacturing",
       "type": "TARGETS"
     },

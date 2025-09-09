@@ -1,0 +1,241 @@
+{
+  "id": "accelerator_asimov_legacy_migration",
+  "type": "accelerator",
+  "name": "ASIMOV - App Modernization",
+  "fullName": "ASIMOV - Agentic Framework for Legacy Migration",
+  "category": "Legacy Modernization",
+  "description": "AI-powered agentic framework for end-to-end legacy system modernization and transformation. ASIMOV automates the migration of legacy codebases to modern, reliable technology stacks with comprehensive testing and documentation generation.",
+  "keyFeatures": [
+    "Agentic Framework - Multi-agent system with specialized agents for different migration phases",
+    "Legacy to Modern Codebase - End-to-end transformation (e.g., COBOL to Java, Delphi to C#)",
+    "Re-architecting Legacy - Modular scalable design transformation (Monolith to Microservice)",
+    "Technology Version Upgrades - Cross-technology stack upgrades (Angular 0 to 16, Java 8 to 21)",
+    "Zero Cloud Dependency - Complete on-premise migration capabilities",
+    "Automated Test Generation - AI-generated comprehensive test cases with high coverage",
+    "Code Quality Optimization - Excellent code quality with architectural best practices",
+    "Human-in-the-Loop - Expert validation and review processes"
+  ],
+  "technicalArchitecture": {
+    "components": [
+      "Code Ingestor - Legacy source code ingestion and parsing",
+      "Code Context Enrichment Agent - Builds relationships, dependencies, and descriptions",
+      "Target Ontology Configurator - Target architecture and coding guidelines setup",
+      "Design Agent - Re-architecture and modular design transformation",
+      "Code Translation Agent - Automated code generation and transformation",
+      "Test Generation Agent - Automated unit test creation with high coverage",
+      "Code Optimizer - Performance and quality optimization",
+      "Migration Dashboard - Real-time insights and progress tracking",
+      "CodeMap Explorer UI - Visual code relationship and dependency mapping"
+    ],
+    "workflow": [
+      "Analysis & Planning - Expert analysis and agent customization",
+      "Design & Development - Code ingestion, enrichment, and translation",
+      "Testing & Validation - Automated test generation and expert review",
+      "Deployment - CI/CD automation and customer deployment"
+    ]
+  },
+  "migrationCapabilities": [
+    "Legacy Language Migration - COBOL to Java, Delphi to C#, VB.NET to .NET Core",
+    "Architecture Transformation - Monolith to Microservices, Tightly coupled to Modular",
+    "Technology Stack Upgrades - Version upgrades across technology stacks",
+    "UI Modernization - Legacy UI to modern web frameworks (React, Angular)",
+    "Database Migration - Legacy database to modern database systems",
+    "Cloud-Native Architecture - Migration to cloud-ready, scalable architectures"
+  ],
+  "aiMlCapabilities": [
+    "Large Language Models - LLM-assisted code analysis and transformation",
+    "Generative AI Agents - Specialized AI agents for different migration tasks",
+    "Automated Code Generation - AI-powered target code generation",
+    "Test Case Generation - AI-generated comprehensive test suites",
+    "Documentation Generation - Automated technical documentation creation",
+    "Code Quality Analysis - AI-powered code quality assessment and optimization"
+  ],
+  "supportedTechnologies": {
+    "sourceLanguages": [
+      "COBOL",
+      "Delphi",
+      "VB.NET",
+      "Java 7/8",
+      "Legacy Angular (0.x)",
+      "Proprietary Languages"
+    ],
+    "targetLanguages": [
+      "Java 17/21",
+      "C# / .NET Core",
+      "JavaScript/TypeScript",
+      "Python"
+    ],
+    "targetFrameworks": [
+      "React",
+      "Angular 16+",
+      ".NET Core",
+      "Spring Boot",
+      "Microservices Architecture"
+    ],
+    "databases": [
+      "Neo4j",
+      "SQL Server",
+      "PostgreSQL",
+      "MongoDB"
+    ]
+  },
+  "clientValue": [
+    "Migration Time Reduction - Up to 70% reduction in migration time",
+    "Cost Savings - Up to 60% reduction in migration costs",
+    "Code Quality - Highly maintainable future-ready code",
+    "Zero Cloud Dependency - Complete vendor-agnostic migrated code",
+    "Comprehensive Deliverables - Source code, test cases, and documentation",
+    "Excellent Code Quality - Optimized, well-structured modern code"
+  ],
+  "performanceMetrics": [
+    "Up to 70% reduction in migration time",
+    "Up to 60% reduction in migration cost",
+    "85% automated unit test coverage",
+    "40% cost reduction compared to manual approaches",
+    "50% reduction in feature development time post-migration",
+    "75% reduction in security vulnerability exposure",
+    "100% throughput improvement in migrated systems"
+  ],
+  "migrationProcess": [
+    "Discovery & Analysis - Comprehensive legacy codebase assessment",
+    "Expert Analysis - Technical feasibility and migration strategy",
+    "Agent Customization - Tailoring AI agents for specific migration needs",
+    "Agentic Execution - Automated code transformation with AI agents",
+    "Expert Validation - Human expert review and quality assurance",
+    "Customer Review - Client validation and acceptance",
+    "Deployment - Production deployment with CI/CD automation"
+  ],
+  "successStories": [
+    {
+      "client": "European Education Technology Provider",
+      "challenge": "Nearly 3 million LOCs (Delphi) could not scale to cloud or deliver rich browser experience",
+      "solution": "ASIMOV auto-generated clean C#/.NET Core APIs and React application",
+      "outcome": "Delphi to .NET 8 & React migration",
+      "impact": "Modernization completed in 40% cost of manual approach, created foundation for improved user experience",
+      "keyDeliverables": [
+        "Cloud-native C#/.Net application",
+        "AI generated automated Unit test with 85% coverage",
+        "Accessible, responsive portal for students, staff and administrators"
+      ],
+      "businessImpact": "Processing payments, data and communications for 11,000+ schools and universities"
+    },
+    {
+      "client": "Global Inventory & Warehouse Management Platform",
+      "challenge": "Critical services on out-of-support Java 7, security patches ceased, performance lagged",
+      "solution": "LLM-assisted upgrade pipeline automatically scanned 1 million lines of code",
+      "outcome": "Java 8 to Java 21 upgrade",
+      "impact": "Security-vulnerability exposure cut by 75%, inventory-sync throughput doubled",
+      "keyDeliverables": [
+        "Java 21 codebase with automated API tests",
+        "Updated code documentation for complete code base",
+        "Automated unit test generated in JUnit5"
+      ],
+      "businessImpact": "Serving manufacturers and distributors worldwide, processing millions of transactions daily"
+    },
+    {
+      "client": "Global Logistics Provider",
+      "challenge": "Legacy monolithic, tightly coupled UI and business logic, difficult to scale and maintain",
+      "solution": "GenAI-agentic approach to analyze and modularize legacy VB.Net code",
+      "outcome": "VB.Net to .Net Core re-architecture",
+      "impact": "Reduced feature development time by 50%, future-ready scalable architecture",
+      "keyDeliverables": [
+        "Modular .NET Core backend and React-based frontend",
+        "Automated toolchain for code analysis and transformation",
+        "Technical documentation"
+      ],
+      "businessImpact": "Multimodal transport, container freight stations, and contract logistics services"
+    }
+  ],
+  "tools": [
+    "ASIMOV Agentic Framework",
+    "CodeMap Explorer",
+    "Migration Dashboard",
+    "Code Translation Agents",
+    "Test Generation Agents",
+    "Design Agents",
+    "Code Optimization Tools",
+    "CI/CD Automation Pipeline"
+  ],
+  "frameworks": [
+    "Agentic AI Framework",
+    "Large Language Models (LLMs)",
+    "Code Graph Analysis",
+    "Automated Testing Frameworks",
+    "Migration Pattern Libraries",
+    "Best Practice Enforcement"
+  ],
+  "techStack": [
+    "ASIMOV Framework",
+    "Large Language Models",
+    "Graph Database (Neo4j)",
+    "React/Angular for UI",
+    ".NET Core/Java for Backend",
+    "Automated Testing Tools",
+    "CI/CD Pipeline Tools"
+  ],
+  "targetIndustries": [
+    "Financial Services",
+    "Manufacturing",
+    "Insurance",
+    "Healthcare",
+    "Education Technology",
+    "Logistics & Transportation",
+    "Government"
+  ],
+  "businessImpactMetrics": [
+    "Up to 70% reduction in migration time",
+    "Up to 60% reduction in migration costs",
+    "Zero cloud dependency in migrated code",
+    "Highly maintainable future-ready code",
+    "Comprehensive test coverage (85%+)",
+    "Modern scalable architecture",
+    "Improved system performance and throughput"
+  ],
+  "implementationApproach": [
+    "Assessment Phase - Discovery and analysis of legacy systems",
+    "Planning Phase - Migration strategy and agent configuration",
+    "Execution Phase - Automated migration with agentic framework",
+    "Validation Phase - Expert review and quality assurance",
+    "Deployment Phase - Production rollout with CI/CD automation",
+    "Support Phase - Post-migration support and optimization"
+  ],
+  "maturityLevel": "mature",
+  "relationships": {
+    "outgoing": [
+      {
+        "to": "tech_python",
+        "type": "IMPLEMENTS"
+      },
+      {
+        "to": "tech_nodejs",
+        "type": "IMPLEMENTS"
+      },
+      {
+        "to": "tech_react",
+        "type": "IMPLEMENTS"
+      },
+      {
+        "to": "industry_financial_services",
+        "type": "TARGETS"
+      },
+      {
+        "to": "industry_manufacturing",
+        "type": "TARGETS"
+      }
+    ],
+    "incoming": [
+      {
+        "from": "coe_reengineering",
+        "type": "USES"
+      },
+      {
+        "from": "coe_testing",
+        "type": "USES"
+      }
+    ]
+  },
+  "content": {
+    "type": "file",
+    "source": "content/accelerator/asimov_legacy_migration.md"
+  }
+}
